@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Tracker Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">PT</div>
+        <div>
+          <p>Campus placements</p>
+          <h1>Placement Tracker</h1>
+        </div>
+      </div>
+
+      <div class="role-switcher" aria-label="Role switcher">
+        <button class="role-pill active" data-role="student">Student</button>
+        <button class="role-pill" data-role="officer">Officer</button>
+        <button class="role-pill" data-role="hod">HOD</button>
+      </div>
+
+      <nav id="nav" class="nav-list" aria-label="Application pages"></nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="pageRole">Student portal</p>
+          <h2 id="pageTitle">Dashboard</h2>
+        </div>
+        <div class="top-actions">
+          <button class="ghost-button" id="demoDataButton">Reset demo data</button>
+          <button class="primary-button" data-page="auth">Open auth</button>
+        </div>
+      </header>
+
+      <section id="page" class="page"></section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="script.js"></script>
+</body>
+</html>
